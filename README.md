@@ -3,7 +3,7 @@
 ![NIST 800-171](https://img.shields.io/badge/Governance-NIST_SP_800--171_%2F_CMMC-0096A9?style=for-the-badge)
 ![Windows Event Forensics](https://img.shields.io/badge/Blue_Team-Event_ID_4625_%26_SIEM-D98324?style=for-the-badge)
 ![Post-Quantum Ready](https://img.shields.io/badge/Crypto--Agility-NIST_FIPS_203_%2F_204-9F1239?style=for-the-badge)
-![Capstone](https://img.shields.io/badge/CAPSTONE-AI--ASSISTED_OSINT_DOSSIER-blue)
+![Capstone](https://img.shields.io/badge/CAPSTONE-AI--ASSISTED_OSINT_DOSSIER-blue?style=for-the-badge)
 
 📍 Greater Toronto Area, Ontario, Canada | 🔗  | 📧 annette.emedo@gmail.com 
  
