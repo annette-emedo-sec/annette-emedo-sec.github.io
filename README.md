@@ -1,5 +1,5 @@
 # Anthoniette Emedo - Cybersecurity & GRC Portfolio 
-� Greater Toronto Area, Ontario, Canada | 🔗  | 📧 annette.emedo@gmail.com 
+📍 Greater Toronto Area, Ontario, Canada | 🔗  | 📧 annette.emedo@gmail.com 
  
 > **Target Roles:** Junior Healthcare Privacy & Security Officer | Junior GRC Analyst | Third-Party Risk Auditor (TPRM) | SOC Analyst Tier 1 
  --- 
