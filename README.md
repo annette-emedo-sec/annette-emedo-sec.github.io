@@ -1,9 +1,10 @@
 # Anthoniette Emedo - Cybersecurity & GRC Portfolio 
-![Ontario PHIPA](https://img.shields.io/badge/Privacy-Ontario_PHIPA_%26_PIPEDA-102C57?style=for-the-badge)
-![NIST 800-171](https://img.shields.io/badge/Governance-NIST_SP_800--171_%2F_CMMC_CUI-0096A9?style=for-the-badge)
-![Windows Event Forensics](https://img.shields.io/badge/Blue_Team-Event_ID_4625_%26_SIEM-D98324?style=for-the-badge)
-![Post-Quantum Ready](https://img.shields.io/badge/Crypto--Agility-NIST_FIPS_203_%2F_204-9F1239?style=for-the-badge)
-![Capstone](https://img.shields.io/badge/CAPSTONE-AI--ASSISTED_OSINT_DOSSIER-blue?style=for-the-badge)
+![ISC2 CC](https://img.shields.io/static/v1?label=ISC2&message=Certified%20in%20Cybersecurity&color=green&style=flat-square)
+![Ontario PHIPA](https://img.shields.io/badge/Privacy-Ontario_PHIPA_%26_PIPEDA-102C57?style=flat-square)
+![NIST 800-171](https://img.shields.io/badge/Governance-NIST_SP_800--171_%2F_CMMC_CUI-0096A9?style=flat-square)
+![Windows Event Forensics](https://img.shields.io/badge/Blue_Team-Event_ID_4625_%26_SIEM-D98324?style=flat-square)
+![Post-Quantum Ready](https://img.shields.io/badge/Crypto--Agility-NIST_FIPS_203_%2F_204-9F1239?style=flat-square)
+![Capstone](https://img.shields.io/badge/Capstone-AI--Assisted_OSINT_Dossier-blue?style=flat-square)
 
 📍 Greater Toronto Area, Ontario, Canada | 🔗  | 📧 annette.emedo@gmail.com 
  
