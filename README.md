@@ -6,10 +6,10 @@
  
 ## 🛡️ Technical & Governance Skills Matrix 
 - **Operating Systems & Hardening:** Windows 11 Security Baselines (UAC, Account Lockout, HVCI), Linux CLI (`chmod`, `chown`, RBAC least privilege)
--- **Networking & Perimeter Defense:** TCP/IP, OSI Model, MTR Traceroute, PCAP Traffic Forensics, Stateful Firewall ACLs (`wf.msc`, `ufw`)
-- - **Detection, SIEM & Threat Intel:** Windows Event Viewer (Event IDs 4624/4625/4720/4672), SIEM Log Triage, Passive OSINT (URLScan.io, VirusTotal), Nmap, NIST NVD / CVSS
-- - **Cryptography & Future-Readiness:** SHA-256 File Integrity, TLS 1.3 PKI Inspection (Qualys SSL Labs), Post-Quantum Lattice Cryptography awareness (NIST FIPS 203/204)
-- - **Governance, Privacy & IR:** NIST SP 800-61 Incident Response, Ontario PHIPA & Federal PIPEDA Breach Notification, NIST SP 800-171 / CMMC 2.0, 5x5 Qualitative Risk Matrix 
+- **Networking & Perimeter Defense:** TCP/IP, OSI Model, MTR Traceroute, PCAP Traffic Forensics, Stateful Firewall ACLs (`wf.msc`, `ufw`)
+- **Detection, SIEM & Threat Intel:** Windows Event Viewer (Event IDs 4624/4625/4720/4672), SIEM Log Triage, Passive OSINT (URLScan.io, VirusTotal), Nmap, NIST NVD / CVSS
+- **Cryptography & Future-Readiness:** SHA-256 File Integrity, TLS 1.3 PKI Inspection (Qualys SSL Labs), Post-Quantum Lattice Cryptography awareness (NIST FIPS 203/204)
+- **Governance, Privacy & IR:** NIST SP 800-61 Incident Response, Ontario PHIPA & Federal PIPEDA Breach Notification, NIST SP 800-171 / CMMC 2.0, 5x5 Qualitative Risk Matrix 
  --- 
  
 ## 🏆 Featured Capstone Project: AI-Assisted OSINT Dossier 
